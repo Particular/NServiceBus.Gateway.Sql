@@ -1,0 +1,6 @@
+The following nullable warnings are present in NServiceBus.Gateway.Sql.csproj.
+Changes that make this list longer should not be approved.
+-----
+
+src/NServiceBus.Gateway.Sql/Seam/SqlGatewayDeduplicationConfiguration.cs
+  CS8618: Non-nullable field 'connectionBuilder' must contain a non-null value when exiting constructor. Consider adding the 'required' modifier or declaring the field as nullable.
